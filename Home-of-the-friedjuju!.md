@@ -1,9 +1,13 @@
 **Welcome to the friedjuju wiki!**
 
 > There once was a thing called JSON
+
 > That desired a sweet transformation
+
 > He started to think
+
 > And came to the brink
+
 > Of a deep technological meditation!
 
 - Anonymous
