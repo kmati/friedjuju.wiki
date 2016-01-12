@@ -1,8 +1,8 @@
 **Welcome to the friedjuju wiki!**
 
-> There once was a thing called JSON
+> There once was an object named JSON
 
-> That desired a sweet transformation
+> Who desired a sweet transformation
 
 > He started to think
 
